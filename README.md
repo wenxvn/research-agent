@@ -15,6 +15,10 @@ Research Agent 是一个工程化的个人研究员 Agent。当前版本为 **V0
 - 使用 SQLite 保存 research run 历史
 - Next.js 前端展示首页、历史列表和详情页
 
+## 技术导览
+
+后续维护者或 AI Agent 可以先阅读 [TECHNICAL_REPORT.md](./TECHNICAL_REPORT.md)，快速掌握架构、核心流程、模块边界和扩展路径。
+
 ## 技术栈
 
 - Frontend: Next.js, TypeScript, App Router, Tailwind CSS
@@ -48,6 +52,30 @@ pip install -e ".[test]"
 cd apps/web
 npm install
 ```
+
+## 一键启动
+
+macOS：
+
+```bash
+./scripts/start-mac.command
+```
+
+也可以在 Finder 里双击 `scripts/start-mac.command`。脚本会自动检查 `.env`、创建后端虚拟环境、安装依赖，并同时启动后端和前端。停止服务时，在启动窗口按 `Ctrl+C`。
+
+Windows：
+
+```bat
+scripts\start-win.bat
+```
+
+也可以双击 `scripts\start-win.bat`。脚本会自动检查 `.env`、创建后端虚拟环境、安装依赖，并分别打开后端和前端 PowerShell 窗口。停止服务时，关闭这两个 PowerShell 窗口。
+
+默认地址：
+
+- 前端：`http://localhost:3000`
+- 后端：`http://localhost:8000`
+- 健康检查：`http://localhost:8000/health`
 
 ## 启动后端
 
