@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: #f7f8fa;
+  color: #111827;
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+.section-title {
+  @apply text-base font-semibold text-slate-950;
+}
+
+.subsection-title {
+  @apply text-sm font-semibold text-slate-900;
+}
+
+.markdown-body {
+  @apply text-sm leading-7 text-slate-800;
+}
+
+.markdown-body h1 {
+  @apply mb-4 text-2xl font-semibold leading-tight text-slate-950;
+}
+
+.markdown-body h2 {
+  @apply mb-2 mt-6 text-lg font-semibold text-slate-950;
+}
+
+.markdown-body ul {
+  @apply my-3 list-disc space-y-2 pl-5;
+}
+
+.markdown-body p {
+  @apply my-3;
+}
+
+.markdown-body a {
+  @apply font-medium text-blue-700 hover:underline;
+}
