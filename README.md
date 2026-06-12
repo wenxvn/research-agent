@@ -15,9 +15,16 @@ Research Agent 是一个工程化的个人研究员 Agent。当前版本为 **V0
 - 使用 SQLite 保存 research run 历史
 - Next.js 前端展示首页、历史列表和详情页
 
-## 技术导览
+## AI / 工程师入口
 
-后续维护者或 AI Agent 可以先阅读 [TECHNICAL_REPORT.md](./TECHNICAL_REPORT.md)，快速掌握架构、核心流程、模块边界和扩展路径。
+后续维护者或 AI Agent 可以按下面顺序快速进入项目：
+
+- [AGENTS.md](./AGENTS.md)：AI 开工协议、必读顺序、边界和验证命令。
+- [PROJECT_MAP.md](./PROJECT_MAP.md)：前端、后端、Agent、搜索、读取和数据库地图。
+- [WORKFLOWS.md](./WORKFLOWS.md)：常见任务的修改路径和验证方式。
+- [ROADMAP.md](./ROADMAP.md)：后续功能优先级和暂不做事项。
+- [SKILL_ROUTING.md](./SKILL_ROUTING.md)：972 个 skill 的白名单使用规则。
+- [TECHNICAL_REPORT.md](./TECHNICAL_REPORT.md)：完整架构、核心流程、模块边界和扩展路径。
 
 ## 技术栈
 
